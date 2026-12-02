@@ -1,0 +1,6 @@
+{
+  "name": "NoteCraft AI",
+  "description": "AI Notes Generator, Smart Summarizer, Revision Sheet, and Interactive Flashcard Studio powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
